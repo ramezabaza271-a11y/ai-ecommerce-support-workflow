@@ -1,0 +1,12 @@
+{
+  "product_id": "string",
+  "name": "string",
+  "price": "number",
+  "currency": "EGP",
+  "in_stock": "boolean",
+  "stock_quantity": "integer",
+  "shipping_tiers": {
+    "local": 50,
+    "regional": 75
+  }
+}
